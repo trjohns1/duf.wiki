@@ -16,6 +16,8 @@ An ideal DevOps framework would provide the following resources so that the appl
 * **Maintenance Modes**. The ability to place individual utilities or the overall system into a maintenance mode.
 * **User Interface**. An overall user interface into which utility elements can be easily placed.
 
+![](https://github.com/trjohns1/duf/blob/master/duf.png)
+
 ### Registration
 In order for utilities to take advantage of the shared resources they will need to be registered with the DUF. An important design decision is this registration process. Will registration be a manual process or automated? Will utilities be able to be enabled and disabled centrally from an administrative interface?
 
