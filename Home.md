@@ -31,7 +31,9 @@ Whether to require all utilities to be written in a common language is key decis
 
 ### File System Conventions
 File system conventions should be followed to make the code easier to maintain.
-```duf
+
+```
+duf
     /duf_core        # All of the DUF structure and shared resources
     /utility_1       # All of the files for utility application number 1
         /main        # Main code
