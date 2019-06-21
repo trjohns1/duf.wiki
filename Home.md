@@ -29,4 +29,26 @@ This architectural decision likely means that an individual utility should not d
 ### Languages
 Whether to require all utilities to be written in a common language is key decision. A common language is especially helpful for the application registration process and access to shared resources. Without a common language explicit interfaces will need to be defined for each shared resource.
 
+### File System Conventions
+File system conventions should be followed to make the code easier to maintain.
+`duf
+    /duf_core        # All of the DUF structure and shared resources
+    /utility_1       # All of the files for utility application number 1
+        /main        # Main code
+        /etc         # Supporting code and scripts
+        /config      # Configuration data
+        /bin         # Executables
+        /lib         # Library components
+        /db          # Database access code
+        /ui          # Javascript and HTML
+    /utility_2
+        /main
+        /etc
+        /config
+        /bin
+        /lib
+        /db
+`
 
+### Database Access
+Whether to employ a database abstraction layer is an important decision. Many DevOps environments may not require this because they plan to stick with the same database for the life of the system. In this case it may be sufficient to simply require that all code that accesses the database be stored in the utility's /db directory. In the unlikely event that a database system is changed the code that needs refactoring can be quickly identified and tested.
