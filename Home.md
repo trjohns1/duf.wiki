@@ -30,7 +30,7 @@ This architectural decision likely means that an individual utility should not d
 Whether to require all utilities to be written in a common language is key decision. A common language is especially helpful for the application registration process and access to shared resources. Without a common language explicit interfaces will need to be defined for each shared resource.
 
 ### File System Conventions
-File system conventions should be followed to make the code easier to maintain.
+File system conventions should be followed to make the code easier to maintain. These should be developed as part of the DUF as in the example below.
 
 ```
 duf
