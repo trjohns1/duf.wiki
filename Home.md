@@ -31,7 +31,7 @@ Whether to require all utilities to be written in a common language is key decis
 
 ### File System Conventions
 File system conventions should be followed to make the code easier to maintain.
-`duf
+```duf
     /duf_core        # All of the DUF structure and shared resources
     /utility_1       # All of the files for utility application number 1
         /main        # Main code
@@ -48,7 +48,7 @@ File system conventions should be followed to make the code easier to maintain.
         /bin
         /lib
         /db
-`
+```
 
 ### Database Access
 Whether to employ a database abstraction layer is an important decision. Many DevOps environments may not require this because they plan to stick with the same database for the life of the system. In this case it may be sufficient to simply require that all code that accesses the database be stored in the utility's /db directory. In the unlikely event that a database system is changed the code that needs refactoring can be quickly identified and tested.
