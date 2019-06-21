@@ -19,3 +19,14 @@ An ideal DevOps framework would provide the following resources so that the appl
 ### Registration
 In order for utilities to take advantage of the shared resources they will need to be registered with the DUF. An important design decision is this registration process. Will registration be a manual process or automated? Will utilities be able to be enabled and disabled centrally from an administrative interface?
 
+### API
+Utilities should not generate their own HTML or other user interface elements but should instead present REST interfaces through the web server. This accomplishes several important things:
+* Allows other utilities within the DUF to access services provided by their peer utilities.
+* Allows external systems to utilize utility services.
+* Separates user interface design into a separate activity potentially executed by UI enthusiasts, leading to a better UX.
+This architectural decision likely means that an individual utility should not directly call code in other utilities, but rather rely on the REST interface. Code reuse should happen via the creation of libraries instead.
+
+### Languages
+Whether to require all utilities to be written in a common language is key decision. A common language is especially helpful for the application registration process and access to shared resources. Without a common language explicit interfaces will need to be defined for each shared resource.
+
+
