@@ -8,14 +8,11 @@ In a DevOps environment there is a need to be able to build and deploy numerous 
 
 ### Common Resources
 An ideal DevOps framework would provide the following resources so that the application developer would not have to create them for each utility.
-* Host
-* Web Server
-* Database
-* Authentication
-* User Management
-* Authorization
-* Maintenance modes
-* User interface
-
-* 
+* **Host**. A server to host the application.
+* **Web Server**. A web server to respond to user requests.
+* **Database**. A single database to host application and system data.
+* **Authentication**. Integration with enterprise SSO.
+* **Authorization**. The ability to add and remove users and set their authorization levels.
+* **Maintenance Modes**. The ability to place individual utilities or the overall system into a maintenance mode.
+* **User Interface**. An overall user interface into which utility elements can be easily placed.
 
