@@ -22,19 +22,19 @@ An ideal DevOps framework would provide the following resources so that the appl
 In order for utilities to take advantage of the shared resources they will need to be registered with the DUF. An important design decision is this registration process. Will registration be a manual process or automated? Will utilities be able to be enabled and disabled centrally from an administrative interface?
 Registration may include the following activities
 * Database
-** Obtain a connection to the database
-** Grant privileges
-** Create tables
+  * Obtain a connection to the database
+  * Grant privileges
+  * Create tables
 * Auth
-** Create roles for the application
+  * Create roles for the application
 * General
-** Register application name
-** Register maintenance mode parameters
+  * Register application name
+  * Register maintenance mode parameters
 * Web Service
-** Register web services with routing engine (if applicable)
+  * Register web services with routing engine (if applicable)
 * User Interface
-** Register HTML pages
-** Register javascript scripts
+  * Register HTML pages
+  * Register javascript scripts
 
 ### API
 Utilities should not generate their own HTML or other user interface elements but should instead present REST interfaces through the web server. This accomplishes several important things:
