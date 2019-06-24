@@ -37,7 +37,7 @@ Registration may include the following activities
   * Register javascript scripts
 
 ### API
-Utilities should not generate their own HTML or other user interface elements but should instead present REST interfaces through the web server. This accomplishes several important things:
+_Utilities should not generate their own HTML or other user interface elements_ but should instead present REST interfaces through the web server. Utilities should return information to the requestor via a structured data format (e.g JSON). This accomplishes several important things:
 * Allows other utilities within the DUF to access services provided by their peer utilities.
 * Allows external systems to utilize utility services.
 * Separates user interface design into a separate activity potentially executed by UI enthusiasts, leading to a better UX.
