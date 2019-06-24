@@ -77,3 +77,10 @@ duf
 
 ### Database Access
 Whether to employ a database abstraction layer is an important decision. Many DevOps environments may not require this because they plan to stick with the same database for the life of the system. In this case it may be sufficient to simply require that all code that accesses the database be stored in the utility's /db directory. In the unlikely event that a database system is changed the code that needs refactoring can be quickly identified and tested.
+
+### Getting Started
+Once the framework is in place development can begin in an organized fashion as follows:
+1. **Document API**. The first step is to write complete documentation for the REST API. Share that documentation with team members and management to get approval to move forward. Argue over architecture and function during the documentation phase and before writing code.
+2. **Stub & Unit Test**. Write stub code that makes calls to the API and that responds from the API using canned data. This will allow the user interface and core utility coding efforts to proceed independently and in parallel. This also means the code is ready for regression testing from the beginning.
+3. **Build Core Code**. Write the core code to provide the utility or UI functionality as described in the API documentation. Test it against the unit tests.
+4. **Cleanup**. Augment documentation and unit tests as necessary to reflect final code disposition.
