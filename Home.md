@@ -5,6 +5,7 @@ This document describes a high level architecture for an application framework t
 
 ### Discussion
 In a DevOps environment there is a need to be able to build and deploy numerous small utility applications. These utilities are built by various people over time and need to respond quickly to network or data center environmental changes. As such, maintainability and quick deployment are key characteristics. It is also the case that many utilities will have a common set of requirements, such as database access, authentication, and a web user interface. If these common resources can be included in a framework then they do not need to be reconstructed for each utility, speeding development and deployment.
+
 This architecture is not intended for standalone applications, where specific and extensive functionality will dictate the architecture.
 
 ### Common Resources
